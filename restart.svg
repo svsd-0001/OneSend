@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 800 368" role="img" aria-labelledby="title description">
+<title id="title">OneSend and a blind retry after a lost reply</title>
+<desc id="description">Two approved purchases at $12 each. A late retry of A after B raises the blind total to $36. OneSend keeps it at $24.</desc>
+<rect x="0" y="0" width="800" height="368" fill="#365447"/>
+<g font-family="ui-monospace,DejaVu Sans Mono,monospace">
+<rect x="0" y="0" width="476" height="72" fill="#B8C98A"/>
+<rect x="548" y="0" width="252" height="72" fill="#7650A8"/>
+<g transform="translate(495 15) scale(.28 .2625)"><path fill-rule="evenodd" transform="translate(0)" fill="#B8C98A" d="M36 0H62L56 35H81L87 0H113L107 35H129L124 63H102L96 97H118L113 125H91L85 160H59L65 125H40L34 160H8L14 125H-8L-3 97H19L25 63H3L8 35H30ZM51 63L45 97H70L76 63Z"/></g>
+  <text x="25" y="46" font-size="30" fill="#365447" font-weight="bold" text-anchor="start">Late retry</text>
+  <text x="775" y="45" font-size="23" fill="#FCFDF6" font-weight="bold" text-anchor="end">A  /  B  /  A</text>
+  <text x="25" y="120" font-size="23" fill="#B8C98A" font-weight="bold" text-anchor="start">Purchase</text>
+  <text x="290" y="120" font-size="29" fill="#B8C98A" font-weight="bold" text-anchor="middle">A</text>
+  <text x="487" y="120" font-size="29" fill="#B8C98A" font-weight="bold" text-anchor="middle">B</text>
+  <text x="686" y="120" font-size="29" fill="#B8C98A" font-weight="bold" text-anchor="middle">A</text>
+  <path d="M25 143L775 143" stroke="#658070" stroke-width="1"/>
+  <text x="25" y="196" font-size="25" fill="#FCFDF6" font-weight="bold" text-anchor="start">Blind retry</text>
+  <text x="290" y="196" font-size="32" fill="#FCFDF6" font-weight="bold" text-anchor="middle">$12</text>
+  <text x="487" y="196" font-size="32" fill="#FCFDF6" font-weight="bold" text-anchor="middle">$24</text>
+<rect x="610" y="157" width="152" height="55" fill="#7650A8"/>
+  <text x="686" y="196" font-size="32" fill="#FCFDF6" font-weight="bold" text-anchor="middle">$36</text>
+<path d="M353 186h51m-11-11 11 11-11 11" fill="none" stroke="#B8C98A" stroke-width="3"/>
+<path d="M550 186h51m-11-11 11 11-11 11" fill="none" stroke="#B8C98A" stroke-width="3"/>
+  <text x="25" y="274" font-size="25" fill="#FCFDF6" font-weight="bold" text-anchor="start">OneSend</text>
+  <text x="290" y="274" font-size="32" fill="#FCFDF6" font-weight="bold" text-anchor="middle">$12</text>
+  <text x="487" y="274" font-size="32" fill="#FCFDF6" font-weight="bold" text-anchor="middle">$24</text>
+<rect x="610" y="235" width="152" height="55" fill="#B8C98A"/>
+  <text x="686" y="274" font-size="32" fill="#365447" font-weight="bold" text-anchor="middle">$24</text>
+<path d="M353 264h51m-11-11 11 11-11 11" fill="none" stroke="#B8C98A" stroke-width="3"/>
+<path d="M550 264h51m-11-11 11 11-11 11" fill="none" stroke="#B8C98A" stroke-width="3"/>
+  <path d="M25 314L775 314" stroke="#658070" stroke-width="1"/>
+  <text x="25" y="348" font-size="22" fill="#FCFDF6" font-weight="normal" text-anchor="start">Store total after each call</text>
+  <text x="775" y="348" font-size="22" fill="#FCFDF6" font-weight="normal" text-anchor="end">$12 each</text>
+</g>
+</svg>
