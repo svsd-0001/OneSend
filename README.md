@@ -5,7 +5,7 @@
 **The store commits $12. The worker dies before the reply.**
 After restart, the caller submits `{"cents":1200}` again. Should the total be $12 or $24?
 
-[![Store totals for A, B and a late retry of A. A blind retry reaches $36. OneSend stays at $24.](restart.svg)](assets/OneSend-Restart.mp4)
+[![Store totals for A, B and a late retry of A. A blind retry reaches $36. OneSend stays at $24.](restart.svg?v=f0442e)](assets/OneSend-Restart.mp4)
 
 Reproductions. Failure analysis. Private integration. [Open a public issue](https://github.com/svsd-0001/OneSend/issues/new?title=OneSend%20inquiry&body=This%20issue%20is%20public.%20Use%20synthetic%20examples%20only.%20Omit%20credentials%2C%20production%20logs%20and%20customer%20data.%0A%0A)
 
