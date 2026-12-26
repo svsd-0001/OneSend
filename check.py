@@ -40,6 +40,11 @@ def check_case(case):
     for row in case["rows"]:
         require(isinstance(row, list) and len(row) == 2, "Malformed receiver row")
         require(isinstance(row[0], str) and type(row[1]) is int, "Invalid fields")
+    # The worker exits after committing the first call, before any later call.
+    require(
+        case["calls"] and case["rows"] and case["rows"][0][0] == case["calls"][0],
+        "First commit must match the first call",
+    )
     require(all(type(i) is int for i in case["receipts"].values()), "Invalid receipt")
     require(all(n == 1200 for _, n in case["rows"]), "Wrong charge amount")
     require(set(case["receipts"]) == set(case["calls"]), "Wrong receipt set")

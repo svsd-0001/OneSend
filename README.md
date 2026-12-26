@@ -45,6 +45,14 @@ python3 check.py --same-total
 The deliberately altered row must produce `FAIL`. The command exits
 successfully only when the check catches the error.
 
+### What if the receipts also match?
+
+Keep both purchases, reverse their rows, and renumber both receipts.
+The total and every receipt still agree. But in this fixture the worker
+commits A and exits before B can start. A log beginning with B contradicts
+the recorded crash schedule. The [regression tests](test_evidence.py)
+check this on copies of a restart case and an eight-call run.
+
 ## Eight calls
 
 There are 4,140 ways to group eight calls into purchases, ignoring changes

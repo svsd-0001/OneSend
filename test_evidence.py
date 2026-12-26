@@ -39,6 +39,29 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             check.check_pairs([self.pairs[0], case, self.pairs[2]])
 
+    def test_matching_receipts_cannot_move_a_later_charge_before_restart(self):
+        pairs = copy.deepcopy(self.pairs)
+        case = pairs[1]  # AB
+        case["rows"].reverse()
+        case["receipts"] = {"B": 1, "A": 2}
+        # Even the per-approval counts and the receipt numbers agree.
+        self.assertEqual(errors(case), (0, 0, 0))
+        with self.assertRaisesRegex(ValueError, "First commit"):
+            check.check_pairs(pairs)
+
+    def test_first_commit_in_eight_call_sweep(self):
+        original = next(c for c in self.grid if c["calls"] == "ABCDEFGH")
+        case = copy.deepcopy(original)
+        case["rows"][0], case["rows"][1] = case["rows"][1], case["rows"][0]
+        case["receipts"] = {row[0]: i for i, row in enumerate(case["rows"], 1)}
+        self.assertEqual(errors(case), (0, 0, 0))
+        with self.assertRaisesRegex(ValueError, "First commit"):
+            check.check_grid([case if c is original else c for c in self.grid])
+
+    def test_missing_first_commit(self):
+        with self.assertRaisesRegex(ValueError, "First commit"):
+            check.check_case(dict(self.pairs[0], rows=[]))
+
     def test_swapped_receipts(self):
         case = copy.deepcopy(self.pairs[1])
         case["receipts"] = {"A": 2, "B": 1}
