@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 800 240" role="img" aria-labelledby="name detail">
+<title id="name">Identical charges, different approvals</title>
+<desc id="detail">The local SQLite demo records two charges of twelve dollars each. Retrying one approval creates one extra charge. Buying twice creates none.</desc>
+<g font-family="ui-monospace,DejaVu Sans Mono,monospace">
+<g transform="translate(0 0)">
+<rect width="400" height="240" fill="#171717"/>
+<g fill="#F5F0DC">
+<text x="23" y="39" font-size="21" font-weight="bold" letter-spacing="1">RETRY</text>
+<text x="376" y="39" text-anchor="end" font-size="17">1 approval</text>
+<path d="M24 58H376" stroke="#F5F0DC" stroke-width="1.5" stroke-dasharray="6 6" opacity=".55"/>
+<text x="19" y="153" font-size="98" font-weight="bold" letter-spacing="-6" font-family="Arial,Helvetica,sans-serif">$24</text>
+<text x="375" y="107" text-anchor="end" font-size="20">2 calls</text>
+<text x="375" y="144" text-anchor="end" font-size="20">2 charges</text>
+</g>
+<rect x="24" y="181" width="352" height="39" fill="#F0442E"/>
+<text x="200" y="207" text-anchor="middle" fill="#171717" font-size="19" font-weight="bold">1 EXTRA CHARGE</text>
+</g>
+<g transform="translate(400 0)">
+<rect width="400" height="240" fill="#F5F0DC"/>
+<g fill="#171717">
+<text x="23" y="39" font-size="21" font-weight="bold" letter-spacing="1">BUY AGAIN</text>
+<text x="376" y="39" text-anchor="end" font-size="17">2 approvals</text>
+<path d="M24 58H376" stroke="#171717" stroke-width="1.5" stroke-dasharray="6 6" opacity=".55"/>
+<text x="19" y="153" font-size="98" font-weight="bold" letter-spacing="-6" font-family="Arial,Helvetica,sans-serif">$24</text>
+<text x="375" y="107" text-anchor="end" font-size="20">2 calls</text>
+<text x="375" y="144" text-anchor="end" font-size="20">2 charges</text>
+</g>
+<rect x="24" y="181" width="352" height="39" fill="#171717"/>
+<text x="200" y="207" text-anchor="middle" fill="#F5F0DC" font-size="19" font-weight="bold">0 EXTRA CHARGES</text>
+</g>
+</g>
+</svg>
