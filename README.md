@@ -6,7 +6,7 @@ Both requests time out. SQLite records two $12 charges. Change just the number o
 
 [![Retrying one approval records one extra charge. Buying twice records none. Both totals are 24 dollars.](assets/checkout-control.svg)](demo.py)
 
-[Run offline](#run-offline) · [Mock store](store.py) · [Tests](test_demo.py) · [CI](https://github.com/svsd-0001/OneSend/actions/workflows/test.yml)
+[Run offline](#run-offline) · [Mock store](store.py) · [Tests](test_demo.py) · [CI](https://github.com/svsd-0001/checkout-replay/actions/workflows/test.yml)
 
 ## One different input
 
@@ -64,4 +64,4 @@ python3 -m unittest -v
 
 The demo runs the mock store. The checker reads saved records. Its counts describe those fixtures only.
 
-[Request a checkout review](https://github.com/svsd-0001/OneSend/issues/new?title=Checkout%20review&body=Public%20issue.%20Synthetic%20examples%20only.%20No%20credentials%2C%20customer%20data%20or%20production%20logs.%0A%0AExpected%20result%0A%0AObserved%20result%0A%0AMinimal%20example%0A) · Public issue. Synthetic examples only.
+[Request a checkout review](https://github.com/svsd-0001/checkout-replay/issues/new?title=Checkout%20review&body=Public%20issue.%20Synthetic%20examples%20only.%20No%20credentials%2C%20customer%20data%20or%20production%20logs.%0A%0AExpected%20result%0A%0AObserved%20result%0A%0AMinimal%20example%0A) · Public issue. Synthetic examples only.
